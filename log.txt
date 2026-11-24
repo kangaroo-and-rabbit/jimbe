@@ -76,3 +76,6 @@
 - Track.fromElement relit FlagEnabled, FlagDefault, FlagForced et FlagLacing : ils étaient écrits mais jamais relus, toute piste lue passait pour activée, par défaut, non forcée et lacée. Le test aller-retour des drapeaux les écrivait sans les vérifier.
 - Demandé par karideo (sous-titres forcés d'un rip Blu-ray rangés à part des complets) : n'y arrive qu'avec une version publiée (1.2.1). À noter pour karideo au passage : TvCutAudios lit isFlagDefault(), qui dit désormais ce que le fichier porte.
 - 437 tests verts.
+
+2026-11-24 - Dépendances à jour
+- logback-classic 1.6.6 vers 1.6.8 (test), seule dépendance en retard ; plugins Maven déjà à leur dernière version stable (compiler 4.x et source 4.x sont en beta : non pris). Actions déjà à jour. 437 tests verts.
