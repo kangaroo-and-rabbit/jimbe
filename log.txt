@@ -84,3 +84,8 @@
 - PR dependabot #14 (mockito 5.25.0) et #15 (surefire 3.7.0) fusionnées. Leur check « build » échoue seulement sur la soumission du graphe de dépendances (jeton dependabot sans droit d'écriture) : build et tests passent.
 - Les tests demandent plus de 1 Go de tas (OutOfMemoryError avec -Xmx1g, verts avec 2 Go) ; le pom ne fixe pas d'argLine.
 - v1.2.4 déployée sur Sonatype Central (bundle validé, publication manuelle à faire sur central.sonatype.com), puis poussée.
+
+2026-12-14 - Dependabot : une seule PR, fusionnée quand elle est verte
+- Tous les écosystèmes dans un groupe multi-écosystème « all-dependencies » (patterns "*") : une seule PR pour toutes les mises à jour, majeures comprises.
+- Job dependabot-merge dans la CI : fusionne la PR quand le build passe, seulement si l'acteur et l'auteur sont dependabot.
+- La soumission du graphe de dépendances ne tourne plus que sur push : sur une PR dependabot le jeton est en lecture seule et elle rendait le build rouge.
