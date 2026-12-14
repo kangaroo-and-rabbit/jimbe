@@ -79,3 +79,8 @@
 
 2026-11-24 - Dépendances à jour
 - logback-classic 1.6.6 vers 1.6.8 (test), seule dépendance en retard ; plugins Maven déjà à leur dernière version stable (compiler 4.x et source 4.x sont en beta : non pris). Actions déjà à jour. 437 tests verts.
+
+2026-12-14 - Release v1.2.4
+- PR dependabot #14 (mockito 5.25.0) et #15 (surefire 3.7.0) fusionnées. Leur check « build » échoue seulement sur la soumission du graphe de dépendances (jeton dependabot sans droit d'écriture) : build et tests passent.
+- Les tests demandent plus de 1 Go de tas (OutOfMemoryError avec -Xmx1g, verts avec 2 Go) ; le pom ne fixe pas d'argLine.
+- v1.2.4 déployée sur Sonatype Central (bundle validé, publication manuelle à faire sur central.sonatype.com), puis poussée.
