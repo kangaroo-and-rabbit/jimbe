@@ -11,18 +11,16 @@ multi-ecosystem-groups:
       timezone: "Europe/Paris"
     assignees:
       - HeeroYui
+    commit-message:
+      prefix: "[DEV-OPS] (dependabot) "
 
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     patterns: ["*"]
     multi-ecosystem-group: "all-dependencies"
-    commit-message:
-      prefix: "[DEV-OPS] (dependabot) "
 
   - package-ecosystem: "maven"
     directory: "/"
     patterns: ["*"]
     multi-ecosystem-group: "all-dependencies"
-    commit-message:
-      prefix: "[DEV-OPS] (dependabot) "
