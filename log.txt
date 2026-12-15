@@ -89,3 +89,4 @@
 - Tous les écosystèmes dans un groupe multi-écosystème « all-dependencies » (patterns "*") : une seule PR pour toutes les mises à jour, majeures comprises.
 - Job dependabot-merge dans la CI : fusionne la PR quand le build passe, seulement si l'acteur et l'auteur sont dependabot.
 - La soumission du graphe de dépendances ne tourne plus que sur push : sur une PR dependabot le jeton est en lecture seule et elle rendait le build rouge.
+- commit-message est porté par le groupe : dependabot refusait la config (check « .github/dependabot.yml » en échec) quand il était sur les entrées d'un groupe ; corrigé le 2026-12-15.
